@@ -1,0 +1,507 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="StatusFire.UAuth.Desktop.Views.MainWindow"
+        Title="StatusFire UAuth"
+        Width="1180"
+        Height="760"
+        MinWidth="900"
+        MinHeight="600"
+        Background="#17191F"
+        FontFamily="Inter, Segoe UI, sans-serif">
+
+    <Window.Styles>
+        <Style Selector="Button.nav">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#9299A6"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="Padding" Value="14,11"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+
+        <Style Selector="Button.nav:pointerover">
+            <Setter Property="Background" Value="#292D37"/>
+            <Setter Property="Foreground" Value="#F0F2F6"/>
+        </Style>
+
+        <Style Selector="Button.selected">
+            <Setter Property="Background" Value="#35232B"/>
+            <Setter Property="Foreground" Value="#F0445E"/>
+        </Style>
+
+        <Style Selector="Button.nav PathIcon">
+            <Setter Property="Foreground" Value="#9299A6"/>
+        </Style>
+
+        <Style Selector="Button.nav:pointerover PathIcon">
+            <Setter Property="Foreground" Value="#F0F2F6"/>
+        </Style>
+
+        <Style Selector="Button.nav.selected PathIcon">
+            <Setter Property="Foreground" Value="#F0445E"/>
+        </Style>
+
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="#D9233F"/>
+            <Setter Property="Foreground" Value="#FFFFFF"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Padding" Value="18,11"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+
+        <Style Selector="Button.primary:pointerover">
+            <Setter Property="Background" Value="#EC304D"/>
+        </Style>
+    </Window.Styles>
+
+    <Grid ColumnDefinitions="235,*">
+
+        <Border Grid.Column="0"
+                Background="#1E2129"
+                BorderBrush="#30343A"
+                BorderThickness="0,0,1,0">
+
+            <Grid RowDefinitions="Auto,*,Auto">
+
+                <StackPanel Grid.Row="0"
+                            Orientation="Horizontal"
+                            Spacing="11"
+                            Margin="22,25,20,35">
+
+                    <Border Background="#D9233F"
+                            Width="38"
+                            Height="38"
+                            CornerRadius="10"
+                            VerticalAlignment="Center">
+                        <PathIcon Data="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4"
+                                  Width="22"
+                                  Height="22"
+                                  Foreground="#FFFFFF"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel VerticalAlignment="Center" Spacing="1">
+                        <TextBlock Text="StatusFire"
+                                   FontSize="17"
+                                   FontWeight="Bold"
+                                   Foreground="#F0F2F6"/>
+                        <TextBlock Text="UAUTH"
+                                   FontSize="10"
+                                   FontWeight="SemiBold"
+                                   Foreground="#9299A6"
+                                   LetterSpacing="2"/>
+                    </StackPanel>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1" Margin="14,0" Spacing="7">
+
+                    <TextBlock Text="WORKSPACE"
+                               FontSize="10"
+                               FontWeight="Bold"
+                               Foreground="#737B89"
+                               Margin="12,0,0,8"
+                               LetterSpacing="1.5"/>
+
+                    <Button Classes="nav selected">
+                        <StackPanel Orientation="Horizontal" Spacing="13">
+                            <PathIcon Data="M3 3h7v9H3z M14 3h7v5h-7z M14 12h7v9h-7z M3 16h7v5H3z"
+                                      Width="18"
+                                      Height="18"/>
+                            <TextBlock Text="Overview"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Classes="nav">
+                        <StackPanel Orientation="Horizontal" Spacing="13">
+                            <PathIcon Data="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"
+                                      Width="18"
+                                      Height="18"/>
+                            <TextBlock Text="Authenticators"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Classes="nav">
+                        <StackPanel Orientation="Horizontal" Spacing="13">
+                            <PathIcon Data="M5 2h14v20H5z M12 18h.01"
+                                      Width="18"
+                                      Height="18"/>
+                            <TextBlock Text="Devices"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Classes="nav">
+                        <StackPanel Orientation="Horizontal" Spacing="13">
+                            <PathIcon Data="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.03a1.7 1.7 0 0 0-1.8.25l-.07.06h-3.4l-.03-.08a1.7 1.7 0 0 0-1.43-1.17l-.09-.01-1.7-2.94.06-.06a1.7 1.7 0 0 0 .34-1.88l-.04-.08v-3.4l.08-.03a1.7 1.7 0 0 0 1.17-1.43l.01-.09 2.94-1.7.06.06a1.7 1.7 0 0 0 1.88.34l.08-.04h3.4l.03.08a1.7 1.7 0 0 0 1.43 1.17l.09.01 1.7 2.94-.06.06a1.7 1.7 0 0 0-.34 1.88z"
+                                      Width="18"
+                                      Height="18"/>
+                            <TextBlock Text="Settings"/>
+                        </StackPanel>
+                    </Button>
+
+                </StackPanel>
+
+                <Border Grid.Row="2"
+                        Background="#252933"
+                        CornerRadius="10"
+                        Padding="13"
+                        Margin="14">
+
+                    <StackPanel Spacing="5">
+                        <StackPanel Orientation="Horizontal" Spacing="7">
+                            <Ellipse Width="7"
+                                     Height="7"
+                                     Fill="#E5A84B"
+                                     VerticalAlignment="Center"/>
+                            <TextBlock Text="LOCAL MODE"
+                                       FontSize="10"
+                                       FontWeight="Bold"
+                                       Foreground="#E5A84B"
+                                       LetterSpacing="1"/>
+                        </StackPanel>
+
+                        <TextBlock Text="Synchronisation is not configured."
+                                   FontSize="11"
+                                   Foreground="#9299A6"
+                                   TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+            </Grid>
+        </Border>
+
+        <Grid Grid.Column="1"
+              RowDefinitions="Auto,*">
+
+            <Border Grid.Row="0"
+                    BorderBrush="#30343A"
+                    BorderThickness="0,0,0,1"
+                    Padding="30,20">
+
+                <Grid ColumnDefinitions="*,Auto">
+
+                    <StackPanel Spacing="3">
+                        <TextBlock Text="Overview"
+                                   FontSize="23"
+                                   FontWeight="Bold"
+                                   Foreground="#F0F2F6"/>
+                        <TextBlock Text="Manage your authentication accounts."
+                                   FontSize="13"
+                                   Foreground="#9299A6"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1"
+                                Orientation="Horizontal"
+                                Spacing="10"
+                                VerticalAlignment="Center">
+
+                        <Border Background="#252933"
+                                CornerRadius="8"
+                                Padding="12,9">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Ellipse Width="7"
+                                         Height="7"
+                                         Fill="#E5A84B"
+                                         VerticalAlignment="Center"/>
+                                <TextBlock Text="Not synced"
+                                           FontSize="12"
+                                           Foreground="#B9BEC8"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Button Classes="primary">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <PathIcon Data="M12 5v14 M5 12h14"
+                                          Width="16"
+                                          Height="16"
+                                          Foreground="#FFFFFF"/>
+                                <TextBlock Text="Add account"
+                                           VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </Button>
+
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <ScrollViewer Grid.Row="1"
+                          VerticalScrollBarVisibility="Auto">
+
+                <StackPanel Margin="30"
+                            Spacing="25">
+
+                    <Grid ColumnDefinitions="*,*,*"
+                          ColumnSpacing="15">
+
+                        <Border Grid.Column="0"
+                                Background="#252933"
+                                CornerRadius="10"
+                                Padding="18">
+                            <StackPanel Spacing="9">
+                                <TextBlock Text="TOTAL ACCOUNTS"
+                                           FontSize="10"
+                                           FontWeight="Bold"
+                                           Foreground="#9299A6"
+                                           LetterSpacing="1"/>
+                                <TextBlock Text="03"
+                                           FontSize="29"
+                                           FontWeight="Bold"
+                                           Foreground="#F0F2F6"/>
+                                <TextBlock Text="Stored locally"
+                                           FontSize="11"
+                                           Foreground="#9299A6"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Grid.Column="1"
+                                Background="#252933"
+                                CornerRadius="10"
+                                Padding="18">
+                            <StackPanel Spacing="9">
+                                <TextBlock Text="CONNECTED DEVICES"
+                                           FontSize="10"
+                                           FontWeight="Bold"
+                                           Foreground="#9299A6"
+                                           LetterSpacing="1"/>
+                                <TextBlock Text="01"
+                                           FontSize="29"
+                                           FontWeight="Bold"
+                                           Foreground="#F0F2F6"/>
+                                <TextBlock Text="This device"
+                                           FontSize="11"
+                                           Foreground="#9299A6"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Grid.Column="2"
+                                Background="#252933"
+                                CornerRadius="10"
+                                Padding="18">
+                            <StackPanel Spacing="9">
+                                <TextBlock Text="VAULT STATUS"
+                                           FontSize="10"
+                                           FontWeight="Bold"
+                                           Foreground="#9299A6"
+                                           LetterSpacing="1"/>
+                                <TextBlock Text="Setup"
+                                           FontSize="29"
+                                           FontWeight="Bold"
+                                           Foreground="#E5A84B"/>
+                                <TextBlock Text="Security not configured"
+                                           FontSize="11"
+                                           Foreground="#9299A6"/>
+                            </StackPanel>
+                        </Border>
+
+                    </Grid>
+
+                    <StackPanel Spacing="5">
+                        <TextBlock Text="Your authenticators"
+                                   FontSize="18"
+                                   FontWeight="Bold"
+                                   Foreground="#F0F2F6"/>
+                        <TextBlock Text="Your accounts and their current verification codes."
+                                   FontSize="12"
+                                   Foreground="#9299A6"/>
+                    </StackPanel>
+
+                    <StackPanel Spacing="12">
+
+                        <Border Background="#252933"
+                                CornerRadius="10"
+                                Padding="19">
+
+                            <Grid ColumnDefinitions="*,Auto"
+                                  RowDefinitions="Auto,Auto,Auto">
+
+                                <StackPanel Grid.Column="0"
+                                            Spacing="5">
+                                    <TextBlock Text="GitHub"
+                                               FontSize="15"
+                                               FontWeight="SemiBold"
+                                               Foreground="#F0F2F6"/>
+                                    <TextBlock Text="alex@example.com"
+                                               FontSize="11"
+                                               Foreground="#9299A6"/>
+                                </StackPanel>
+
+                                <Border Grid.Column="1"
+                                        Grid.RowSpan="2"
+                                        Background="#30343E"
+                                        CornerRadius="7"
+                                        Padding="12,8"
+                                        VerticalAlignment="Center">
+                                    <TextBlock Text="DEMO"
+                                               FontSize="10"
+                                               FontWeight="Bold"
+                                               Foreground="#E5A84B"/>
+                                </Border>
+
+                                <TextBlock Grid.Row="1"
+                                           Grid.Column="0"
+                                           Text="482 193"
+                                           FontSize="30"
+                                           FontWeight="Bold"
+                                           Foreground="#F0F2F6"
+                                           Margin="0,17,0,9"
+                                           LetterSpacing="3"/>
+
+                                <Grid Grid.Row="2"
+                                      Grid.ColumnSpan="2"
+                                      ColumnDefinitions="*,Auto">
+                                    <ProgressBar Value="65"
+                                                 Maximum="100"
+                                                 Height="5"
+                                                 Background="#3A3F4B"
+                                                 Foreground="#D9233F"
+                                                 VerticalAlignment="Center"/>
+                                    <TextBlock Grid.Column="1"
+                                               Text="Demo code"
+                                               FontSize="10"
+                                               Foreground="#9299A6"
+                                               Margin="12,0,0,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <Border Background="#252933"
+                                CornerRadius="10"
+                                Padding="19">
+
+                            <Grid ColumnDefinitions="*,Auto"
+                                  RowDefinitions="Auto,Auto,Auto">
+
+                                <StackPanel Grid.Column="0"
+                                            Spacing="5">
+                                    <TextBlock Text="Discord"
+                                               FontSize="15"
+                                               FontWeight="SemiBold"
+                                               Foreground="#F0F2F6"/>
+                                    <TextBlock Text="alex@example.com"
+                                               FontSize="11"
+                                               Foreground="#9299A6"/>
+                                </StackPanel>
+
+                                <Border Grid.Column="1"
+                                        Grid.RowSpan="2"
+                                        Background="#30343E"
+                                        CornerRadius="7"
+                                        Padding="12,8"
+                                        VerticalAlignment="Center">
+                                    <TextBlock Text="DEMO"
+                                               FontSize="10"
+                                               FontWeight="Bold"
+                                               Foreground="#E5A84B"/>
+                                </Border>
+
+                                <TextBlock Grid.Row="1"
+                                           Grid.Column="0"
+                                           Text="731 825"
+                                           FontSize="30"
+                                           FontWeight="Bold"
+                                           Foreground="#F0F2F6"
+                                           Margin="0,17,0,9"
+                                           LetterSpacing="3"/>
+
+                                <Grid Grid.Row="2"
+                                      Grid.ColumnSpan="2"
+                                      ColumnDefinitions="*,Auto">
+                                    <ProgressBar Value="35"
+                                                 Maximum="100"
+                                                 Height="5"
+                                                 Background="#3A3F4B"
+                                                 Foreground="#D9233F"
+                                                 VerticalAlignment="Center"/>
+                                    <TextBlock Grid.Column="1"
+                                               Text="Demo code"
+                                               FontSize="10"
+                                               Foreground="#9299A6"
+                                               Margin="12,0,0,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <Border Background="#252933"
+                                CornerRadius="10"
+                                Padding="19">
+
+                            <Grid ColumnDefinitions="*,Auto"
+                                  RowDefinitions="Auto,Auto,Auto">
+
+                                <StackPanel Grid.Column="0"
+                                            Spacing="5">
+                                    <TextBlock Text="Microsoft"
+                                               FontSize="15"
+                                               FontWeight="SemiBold"
+                                               Foreground="#F0F2F6"/>
+                                    <TextBlock Text="alex@example.com"
+                                               FontSize="11"
+                                               Foreground="#9299A6"/>
+                                </StackPanel>
+
+                                <Border Grid.Column="1"
+                                        Grid.RowSpan="2"
+                                        Background="#30343E"
+                                        CornerRadius="7"
+                                        Padding="12,8"
+                                        VerticalAlignment="Center">
+                                    <TextBlock Text="DEMO"
+                                               FontSize="10"
+                                               FontWeight="Bold"
+                                               Foreground="#E5A84B"/>
+                                </Border>
+
+                                <TextBlock Grid.Row="1"
+                                           Grid.Column="0"
+                                           Text="194 602"
+                                           FontSize="30"
+                                           FontWeight="Bold"
+                                           Foreground="#F0F2F6"
+                                           Margin="0,17,0,9"
+                                           LetterSpacing="3"/>
+
+                                <Grid Grid.Row="2"
+                                      Grid.ColumnSpan="2"
+                                      ColumnDefinitions="*,Auto">
+                                    <ProgressBar Value="82"
+                                                 Maximum="100"
+                                                 Height="5"
+                                                 Background="#3A3F4B"
+                                                 Foreground="#D9233F"
+                                                 VerticalAlignment="Center"/>
+                                    <TextBlock Grid.Column="1"
+                                               Text="Demo code"
+                                               FontSize="10"
+                                               Foreground="#9299A6"
+                                               Margin="12,0,0,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                    </StackPanel>
+
+                    <Border Background="#20242C"
+                            BorderBrush="#30343A"
+                            BorderThickness="1"
+                            CornerRadius="10"
+                            Padding="16">
+
+                        <StackPanel Spacing="5">
+                            <TextBlock Text="Security reminder"
+                                       FontSize="13"
+                                       FontWeight="SemiBold"
+                                       Foreground="#F0F2F6"/>
+                            <TextBlock Text="This is an early UI preview. No real authentication secrets are stored or generated yet."
+                                       FontSize="12"
+                                       Foreground="#9299A6"
+                                       TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </Border>
+
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</Window>
